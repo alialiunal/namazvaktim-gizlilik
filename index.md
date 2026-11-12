@@ -1,7 +1,6 @@
 # Namaz Vaktim — Gizlilik Politikası / Privacy Policy / سياسة الخصوصية
 
 Son güncelleme / Last updated / آخر تحديث: 12.11.2026
-
 ---
 
 ## Türkçe
